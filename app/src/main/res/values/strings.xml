@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Canton AutoClick</string>
+    <string name="acc_desc">Mengizinkan aplikasi melakukan tap otomatis pada titik yang kamu tentukan/rekam.</string>
+</resources>
